@@ -70,6 +70,27 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="py-16 bg-white dark:bg-slate-950">
+        <div className="max-w-7xl mx-auto px-6 lg:px-12">
+          <div className="rounded-[2rem] border border-teal-200 dark:border-teal-400/20 bg-gradient-to-br from-white via-teal-50 to-cyan-50 dark:from-slate-900 dark:via-teal-950/30 dark:to-slate-900 p-8 sm:p-10 grid lg:grid-cols-[1.1fr_.9fr] gap-8 items-center">
+            <div>
+              <p className="text-teal-700 dark:text-teal-300 text-xs font-bold uppercase tracking-[0.22em]">Free workplace guide · For employees and visitors</p>
+              <h2 className="mt-3 text-3xl sm:text-4xl font-bold tracking-[-0.035em] text-slate-950 dark:text-white">Build a Strong Working Relationship with Your Manager</h2>
+              <p className="mt-4 text-base leading-7 text-slate-600 dark:text-slate-300">A useful read for new employees and teams: clarify expectations, communicate progress and make feedback part of everyday growth.</p>
+              <div className="mt-6 flex flex-wrap gap-3">
+                <a href="/documents/Eragonova_Strong_Working_Relationships_Guide.docx" download className="inline-flex items-center gap-2 rounded-xl bg-teal-700 px-5 py-3 font-bold text-white hover:bg-teal-600 transition"><Download size={18}/> Download the guide</a>
+                <a href="/resources/" className="inline-flex items-center gap-2 rounded-xl border border-teal-800/20 dark:border-white/20 px-5 py-3 font-bold text-teal-900 dark:text-white hover:bg-teal-100 dark:hover:bg-white/10 transition">More free resources <ArrowRight size={18}/></a>
+              </div>
+            </div>
+            <div className="rounded-3xl border border-teal-900/10 dark:border-white/10 bg-white/70 dark:bg-slate-950/40 p-7">
+              <div className="h-14 w-14 rounded-2xl bg-teal-100 dark:bg-teal-400/15 flex items-center justify-center text-teal-800 dark:text-teal-200"><Users size={26}/></div>
+              <p className="mt-5 text-lg font-bold text-slate-950 dark:text-white">Small habits build a dependable working relationship.</p>
+              <p className="mt-2 text-sm leading-6 text-slate-600 dark:text-slate-300">Start with clear priorities, raise issues while there is time to respond, and follow through on what you agree.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="py-24 bg-slate-50 dark:bg-slate-900/40 border-y border-slate-200 dark:border-white/10 relative overflow-hidden">
         <div className="absolute inset-0 dot-field opacity-15 pointer-events-none" />
         <div className="relative max-w-7xl mx-auto px-6 lg:px-12">

@@ -122,12 +122,35 @@ export default function ResourcesPage() {
         </div>
       </section>
 
+      <section className="py-20 bg-white dark:bg-slate-950 border-b border-slate-200 dark:border-white/10">
+        <div className="max-w-7xl mx-auto px-6 lg:px-12">
+          <div className="rounded-[2rem] border border-teal-200 dark:border-teal-400/20 bg-gradient-to-br from-white via-teal-50 to-cyan-50 dark:from-slate-900 dark:via-teal-950/30 dark:to-slate-900 p-8 sm:p-10 lg:p-12 grid lg:grid-cols-[1.1fr_.9fr] gap-10 items-center">
+            <div>
+              <p className="text-teal-700 dark:text-teal-300 text-xs font-bold uppercase tracking-[0.22em]">Free workplace guide · No signup · For employees and visitors</p>
+              <h2 className="mt-3 text-3xl sm:text-4xl font-bold tracking-[-0.035em] text-slate-950 dark:text-white">Build a Strong Working Relationship with Your Manager</h2>
+              <p className="mt-5 text-base leading-8 text-slate-600 dark:text-slate-300">A practical guide for new employees and the teams who support them. Get clear on expectations, share useful updates, raise concerns early and turn feedback into progress.</p>
+              <div className="mt-7 flex flex-wrap gap-3">
+                <a href="/documents/Eragonova_Strong_Working_Relationships_Guide.docx" download className="inline-flex items-center gap-2 rounded-xl bg-teal-700 px-5 py-3 font-bold text-white hover:bg-teal-600 transition"><Download size={18}/> Download the Word guide</a>
+                <a href="/academy/" className="inline-flex items-center gap-2 rounded-xl border border-teal-800/20 dark:border-white/20 px-5 py-3 font-bold text-teal-900 dark:text-white hover:bg-teal-100 dark:hover:bg-white/10 transition">Explore Eragonova Academy <ArrowRight size={18}/></a>
+              </div>
+            </div>
+            <div className="rounded-3xl border border-teal-900/10 dark:border-white/10 bg-white/70 dark:bg-slate-950/40 p-7">
+              <div className="h-14 w-14 rounded-2xl bg-teal-100 dark:bg-teal-400/15 flex items-center justify-center text-teal-800 dark:text-teal-200"><Users size={26}/></div>
+              <h3 className="mt-5 text-xl font-bold text-slate-950 dark:text-white">Useful for people at every stage</h3>
+              <div className="mt-5 space-y-3 text-sm leading-6 text-slate-600 dark:text-slate-300">
+                {["Set shared expectations from the start.","Make progress and roadblocks easier to discuss.","Create a steady habit of learning from feedback."].map(item => <div key={item} className="flex gap-3"><CheckCircle2 size={18} className="mt-0.5 shrink-0 text-teal-700 dark:text-teal-300"/><span>{item}</span></div>)}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="py-24 bg-white dark:bg-slate-950">
         <div className="max-w-7xl mx-auto px-6 lg:px-12">
           <div className="max-w-3xl">
             <p className="text-blue-600 dark:text-blue-300 text-xs font-bold uppercase tracking-[0.22em]">Resource Formats</p>
             <h2 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold tracking-[-0.035em] text-slate-950 dark:text-white">Knowledge that can support planning and better decisions.</h2>
-            <p className="mt-5 text-base sm:text-lg leading-8 text-slate-600 dark:text-slate-300">As the library grows, Eragonova can publish original templates, guides, technical notes and research. The starter resources below can already be used as planning prompts.</p>
+            <p className="mt-5 text-base sm:text-lg leading-8 text-slate-600 dark:text-slate-300">Explore the featured workplace guide and practical starter checklists below. These original resources are designed to support visitors, employees and teams building stronger ways of working.</p>
           </div>
           <div className="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {resourceTypes.map(([Icon,title,text], index) => (
